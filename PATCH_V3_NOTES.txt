@@ -1,0 +1,8 @@
+PATCH-SUMMIT-FINAL-CONSOLIDATED-v3
+Base: orkio-api-SUMMIT_BUILD_FINAL.zip
+Includes:
+- password reset flow
+- founder escalation tables and endpoints
+- investor access validation
+- summit stage hardening hooks
+- legal/governance readiness scaffolding
